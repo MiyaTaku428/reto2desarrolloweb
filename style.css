@@ -1,0 +1,33 @@
+span.textomain {
+color: rgb(0, 255, 26);
+font-size: 30px;
+font-style: italic;
+font-family: Arial;
+}
+
+#idr {
+width: 400;
+height: 300;
+padding: 30px;
+margin: 40px; 
+}
+
+.tabla p{
+    font-family: Helvetica;
+    font-size: 20px;
+}
+
+.tabla2 p {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+body{
+    background: #2A7B9B;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+ }
+
+ #ex{
+    padding: 15px;
+    margin: 20px; 
+ }
